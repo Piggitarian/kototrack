@@ -5,8 +5,8 @@ const App = () => {
   return (
     <div className="flex min-h-screen flex-col">
       <Navbar />
-      <main className="mx-auto max-w-6xl p-6">
-        <h1 className="w-full flex-1">KotoTrack</h1>
+      <main className="w-full flex-1">
+        <h1 className="text-3xl font-bold">KotoTrack</h1>
       </main>
       <Footer/>
     </div>
