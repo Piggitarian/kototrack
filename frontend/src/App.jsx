@@ -1,12 +1,50 @@
 import Navbar from "./components/Navbar";
-import Footer from "./components/footer";
+import Footer from "./components/Footer";
+import ActionCard from "./components/ActionCard";
+import DuckPractice from "./assets/duckki-practice.svg";
+import DuckReview from "./assets/duckki-review.svg";
 
 const App = () => {
   return (
     <div className="flex min-h-screen flex-col">
       <Navbar />
-      <main className="w-full flex-1">
-        <h1 className="text-3xl font-bold">KotoTrack</h1>
+      <main className="mx-auto w-full max-w-6xl flex-1 p-6">
+        {/* greeting row */}
+        <div>
+          {/* left */}
+            <h1>Good evening, Duckki</h1>
+          {/* Right */}
+            <span>Tuesday, December 29</span>
+        </div>
+        {/* outer */}
+        {/* Outer 3-column grid (2/3 left main + 1/3 right sidebar) */}
+                <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-3">
+                  {/* LEFT (2 of 3 columns): holds the 2 cards side by side */}
+                  <div className="space-y-6 lg:col-span-2">
+                    <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+                      <ActionCard
+                        title="18 cards due"
+                        subtitle="12 vocabulary · 6 grammar"
+                        buttonText="Start review →"
+                        bgClass="bg-[#a78bfa]"
+                        image={DuckReview}
+                        imageAlt="Duck Reading a Book"
+                      />
+                      <ActionCard
+                        title="Practice"
+                        subtitle="JLPT and pitch accent"
+                        buttonText="Start practice →"
+                        bgClass="bg-[#e9d5ff]"
+                        image={DuckPractice}
+                        imageAlt="Duck listening muzic"
+                      />
+                    </div>
+                  </div>
+                  {/* RIGHT (1 of 3 columns): empty sidebar reserved for next widgets */}
+                      <aside className="space-y-6">
+                        {/* Sidebar widgets go here next */}
+                      </aside>
+                </div>
       </main>
       <Footer/>
     </div>
