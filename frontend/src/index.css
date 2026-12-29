@@ -1,1 +1,8 @@
 @import "tailwindcss";
+@layer base {
+  body{
+      background-color: #121214;
+      color: #fafaf9;
+      -webkit-font-smoothing: antialiased;
+  }
+}
