@@ -26,3 +26,5 @@ const Navbar = () => {
 };
 
 export default Navbar;
+
+// this is a basic idea not final most prbaly i wont even have a nav at top in the final itiration this is just me learning react and implimenting it
