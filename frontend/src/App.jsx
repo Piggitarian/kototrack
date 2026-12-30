@@ -10,11 +10,11 @@ const App = () => {
       <Navbar />
       <main className="mx-auto w-full max-w-6xl flex-1 p-6">
         {/* greeting row */}
-        <div>
+        <div className="flex flex-col justify-between gap-1 sm:flex-row sm:items-center">
           {/* left */}
-            <h1>Good evening, Duckki</h1>
+            <h1 className="text-2xl font-bold sm:text-3xl">Good evening, Duckki</h1>
           {/* Right */}
-            <span>Tuesday, December 29</span>
+            <span className="text-sm text-zinc-400">Tuesday, December 29</span>
         </div>
         {/* outer */}
         {/* Outer 3-column grid (2/3 left main + 1/3 right sidebar) */}
