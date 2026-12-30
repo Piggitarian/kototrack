@@ -9,12 +9,12 @@ const navLinkClass = ({ isActive }) =>
 const Navbar = () => {
   return (
     <header className="border-b border-zinc-800 bg-zinc-950/80 backdrop-blur">
-      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <nav className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4 flex-wrap gap-y-3">
         <Link to="/" className="text-lg font-bold text-white">
           KotoTrack
         </Link>
         {/* Dashboard */}
-        <div className="flex items-center gap-6 text-sm">
+        <div className="order-3 flex w-full items-center justify-between gap-4 border-t border-zinc-800/80 pt-3 text-sm sm:order-none sm:w-auto sm:justify-start sm:gap-6 sm:border-0 sm:pt-0">
           <NavLink to="/" end className={navLinkClass}>
             Dashboard
           </NavLink>
