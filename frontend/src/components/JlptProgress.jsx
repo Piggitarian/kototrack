@@ -40,3 +40,5 @@ const JlptProgress = () => {
 };
 
 export default JlptProgress;
+
+// this file is just fot the progress i will most probably imporive the  ui of this in the future

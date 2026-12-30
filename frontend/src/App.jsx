@@ -4,6 +4,7 @@ import ActionCard from "./components/ActionCard";
 import DuckPractice from "./assets/duckki-practice.svg";
 import DuckReview from "./assets/duckki-review.svg";
 import JlptProgress from "./components/JlptProgress";
+import RecentPractice from "./components/RecentPractice";
 
 const App = () => {
   return (
@@ -40,6 +41,7 @@ const App = () => {
                         imageAlt="Duck listening muzic"
                       />
                     </div>
+                    <RecentPractice/>
                   </div>
                   {/* RIGHT (1 of 3 columns): empty sidebar reserved for next widgets */}
                       <aside className="space-y-6">
