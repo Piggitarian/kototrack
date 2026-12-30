@@ -3,6 +3,7 @@ import Footer from "./components/Footer";
 import ActionCard from "./components/ActionCard";
 import DuckPractice from "./assets/duckki-practice.svg";
 import DuckReview from "./assets/duckki-review.svg";
+import JlptProgress from "./components/JlptProgress";
 
 const App = () => {
   return (
@@ -42,7 +43,7 @@ const App = () => {
                   </div>
                   {/* RIGHT (1 of 3 columns): empty sidebar reserved for next widgets */}
                       <aside className="space-y-6">
-                        {/* Sidebar widgets go here next */}
+                        <JlptProgress/>
                       </aside>
                 </div>
       </main>
